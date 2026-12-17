@@ -1,18 +1,21 @@
 # QuickWrite
 
-## Overview
-
-QuickWrite is a powerful note-taking web application built using React. It allows users to take, organize, and manage their notes efficiently. With a clean and intuitive user interface, QuickWrite aims to streamline the note-taking experience, making it quick and easy to jot down and access important information.
+A fast, local-first note-taking app for capturing spontaneous ideas.
 
 ## Features
 
-- **Responsive Design**: QuickWrite is designed to be compatible with various devices and screen sizes, ensuring a seamless note-taking experience across desktop and mobile platforms.
-- **Create and Edit Notes**: Users can create new notes, add titles, descriptions, and organize them into categories for better organization and easy retrieval.
+- **Quick capture** — write a note and press `Ctrl + Enter` (or click **Add note**) to save it.
+- **Inline editing** — click any note to edit it; changes persist automatically.
+- **Search and sort** — filter notes as you type (`/` focuses search) and sort by newest, oldest, or recently edited.
+- **Copy and delete** — copy a note to your clipboard or delete it with confirmation.
+- **Local-first storage** — notes are stored in `localStorage`; nothing leaves your browser.
+- **Dark mode** — toggle light/dark themes from the header, or follow your system preference.
+- **Responsive design** — works across mobile, tablet, and desktop.
+- **Keyboard shortcuts** — `Alt + I` opens the info modal, `/` focuses search, `Ctrl + Enter` adds a note, `Esc` clears search.
+
 ## Installation
 
-To install and run QuickWrite on your local machine, follow these steps:
-
-1. Clone the repository from GitHub:
+1. Clone the repository:
 
    ```bash
    git clone https://github.com/pod-III/quick-write.git
@@ -24,7 +27,7 @@ To install and run QuickWrite on your local machine, follow these steps:
    cd quick-write
    ```
 
-3. Install the necessary dependencies:
+3. Install dependencies:
 
    ```bash
    npm install
@@ -36,14 +39,14 @@ To install and run QuickWrite on your local machine, follow these steps:
    npm run dev
    ```
 
-5. Open your browser and visit `http://localhost:3000` to access the QuickWrite web application.
+5. Open your browser and visit `http://localhost:3000`.
 
 ## Technologies Used
 
 - React
-- HTML/CSS
+- Vite
+- Chakra UI
 - JavaScript
-- Chakra-UI (UI Component Library)
 
 ## License
 
